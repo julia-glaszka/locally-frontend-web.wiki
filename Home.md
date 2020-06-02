@@ -1,1 +1,1 @@
-Welcome to the locally-frontend-web wiki!
+Welcome to the Locally wiki! Try not to get lost here.
